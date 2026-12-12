@@ -1,0 +1,17 @@
+{
+  "scripts/gram_lowdim_20261204/affine_verify.py": "fa5468b157f86388bce8d6796024aeec87b8a151387852d07c8cc9d44b825290",
+  "scripts/gram_dimension_20261202/verification/verify_gram_high_precision.py": "d2e6506a6c9904557f67e12e7e73e6e7613999843a6f47021408b5c1fb1849c1",
+  "scripts/gram_dimension_20261202/verification/gram_certificate.py": "a1b5194e638ad5de2bc7e9c0a774e334403cec586ce53522b93b0ce099b2278e",
+  "scripts/gram_dimension_20261202/verification/gram_exact_arithmetic.py": "ccc2e6933903dbfbb2b8a063bf1d31ef4ce2e6bcfd34934ea2926a6cfc8d3ead",
+  "scripts/gram_lowdim_20261204/scalar_exact.py": "61386c0c1bb2687adfce18b9dddf216c3d109974822465dec28e288b16b94e13",
+  "scripts/gram_highdim_20261204/gmp_backend.py": "ba67ff9b19689d0ee36aee6175dbf0850e069eb55ab0f75b05e1c6956c5295d6",
+  "scripts/gram_highdim_20261204/fast_exact_backend.py": "7235c352c835907a673485cf37b244105a450cd2c68cd04bf06e3cfff1a334b1",
+  "scripts/gram_highdim_20261204/fast_moments.py": "ae5532990a7420888ff07832bb1e646e957aea14d8486a3823256219cfd36643",
+  "scripts/gram_highdim_20261204/combined_gap.py": "0c75623df5a542c8fe9cf51368eef1d8d05dc08473971eb15bd50f4eb0d9838f",
+  "scripts/gram_highdim_20261204/verify_fast.py": "26895c099ece6ff038e6d4a0e428abed0646caa9237cf90931c53a279836c05e",
+  "scripts/gram_highdim_20261204/audit.py": "f60c8ed939f968240893675ef897461d72378c225c38fc14fdbc86c63ebad21c",
+  "scripts/gram_highdim_20261204/audit_fast_exact.py": "22503745259fa8191998803795270914191f7de5d25b6b55e79c5b631226985a",
+  "scripts/gram_lowdim_20261204/curvature_padding.py": "9c1be1784049a277f328521b2c41e588ffd44f15382d35eb64ec020fc1954a18",
+  "outputs/gram128_multistart_20261204/continue_affine/evaluation/kernel.json": "0a568d87f468c1856560f19baca4d280e9a5e67c30bb833fe139b3b1f65b5596",
+  "outputs/gram128_multistart_20261204/continue_affine/evaluation/grid11520/result.json": "8896a5557f7e694c21d933b178d803f177ef540cda79a87a3b6778f571132054"
+}

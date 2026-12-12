@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+results/
+*.shards/
+*.dat
+*.ready.json
+*.nb
+*.wl
+*.wls
+*.m
+.venv/

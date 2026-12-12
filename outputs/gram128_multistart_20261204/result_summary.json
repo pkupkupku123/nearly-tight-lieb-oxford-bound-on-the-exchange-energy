@@ -1,0 +1,196 @@
+{
+  "status": "COMPLETE_COMMON_GRID_NUMERICAL_COMPARISON",
+  "D": 128,
+  "beta": 4,
+  "baseline_coarse": 1.0937553085274936,
+  "baseline_fine": 1.0937514932327983,
+  "previous_certified_upper_bound": 1.093756623,
+  "new_continuum_certificate": false,
+  "best": {
+    "name": "continue_affine",
+    "config": {
+      "name": "continue_affine",
+      "objective": "affine",
+      "start": "best_random",
+      "seed": 7102
+    },
+    "iterations_executed": 200,
+    "selected_iteration": 200,
+    "coarse": 1.0934775381509096,
+    "fine": 1.0934736604238748,
+    "coarse_gain": 0.0002777703765839412,
+    "fine_gain": 0.00027783280892346163,
+    "grid_change": 3.8777270348067105e-06,
+    "pricing_eigenvalue": -4.861475226767928,
+    "search_objective": 1.0934831917551993,
+    "kernel": "outputs/gram128_multistart_20261204/continue_affine/evaluation/kernel.json",
+    "candidate": "outputs/gram128_multistart_20261204/continue_affine/candidate.json",
+    "point_audit": {
+      "status": "PASS_RATIONAL_KERNEL_POINT_AUDIT_NOT_CONTINUUM_PROOF",
+      "kernel_sha256": "0a568d87f468c1856560f19baca4d280e9a5e67c30bb833fe139b3b1f65b5596",
+      "positive_factors": 152,
+      "tail_bound": 96.125581549269,
+      "exact_points": 6,
+      "max_float_vs_exact_error": 1.300314023122695e-13
+    }
+  },
+  "strategies": [
+    {
+      "name": "continue_legacy",
+      "config": {
+        "name": "continue_legacy",
+        "objective": "legacy",
+        "start": "best",
+        "seed": 7101
+      },
+      "iterations_executed": 200,
+      "selected_iteration": 200,
+      "coarse": 1.093647910465188,
+      "fine": 1.0936441058895465,
+      "coarse_gain": 0.00010739806230564142,
+      "fine_gain": 0.00010738734325177468,
+      "grid_change": 3.804575641419561e-06,
+      "pricing_eigenvalue": -0.6701858403513975,
+      "search_objective": 1.093667528258724,
+      "kernel": "outputs/gram128_multistart_20261204/continue_legacy/evaluation/kernel.json",
+      "candidate": "outputs/gram128_multistart_20261204/continue_legacy/candidate.json",
+      "point_audit": {
+        "status": "PASS_RATIONAL_KERNEL_POINT_AUDIT_NOT_CONTINUUM_PROOF",
+        "kernel_sha256": "f1cb060ff9f7226d2ca4356034ab6117fc86b272a7531d9731c638c29a85dfbc",
+        "positive_factors": 512,
+        "tail_bound": 90.03896382131157,
+        "exact_points": 6,
+        "max_float_vs_exact_error": 1.2558530604334095e-13
+      }
+    },
+    {
+      "name": "continue_affine",
+      "config": {
+        "name": "continue_affine",
+        "objective": "affine",
+        "start": "best_random",
+        "seed": 7102
+      },
+      "iterations_executed": 200,
+      "selected_iteration": 200,
+      "coarse": 1.0934775381509096,
+      "fine": 1.0934736604238748,
+      "coarse_gain": 0.0002777703765839412,
+      "fine_gain": 0.00027783280892346163,
+      "grid_change": 3.8777270348067105e-06,
+      "pricing_eigenvalue": -4.861475226767928,
+      "search_objective": 1.0934831917551993,
+      "kernel": "outputs/gram128_multistart_20261204/continue_affine/evaluation/kernel.json",
+      "candidate": "outputs/gram128_multistart_20261204/continue_affine/candidate.json",
+      "point_audit": {
+        "status": "PASS_RATIONAL_KERNEL_POINT_AUDIT_NOT_CONTINUUM_PROOF",
+        "kernel_sha256": "0a568d87f468c1856560f19baca4d280e9a5e67c30bb833fe139b3b1f65b5596",
+        "positive_factors": 152,
+        "tail_bound": 96.125581549269,
+        "exact_points": 6,
+        "max_float_vs_exact_error": 1.300314023122695e-13
+      }
+    },
+    {
+      "name": "perturbed_affine",
+      "config": {
+        "name": "perturbed_affine",
+        "objective": "affine",
+        "start": "perturb",
+        "seed": 7103
+      },
+      "iterations_executed": 200,
+      "selected_iteration": 200,
+      "coarse": 1.112339450371204,
+      "fine": 1.112339801394525,
+      "coarse_gain": -0.01858414184371049,
+      "fine_gain": -0.01858830816172663,
+      "grid_change": -3.5102332085479304e-07,
+      "pricing_eigenvalue": -0.5662813282727067,
+      "search_objective": 1.1123407930295424,
+      "kernel": "outputs/gram128_multistart_20261204/perturbed_affine/evaluation/kernel.json",
+      "candidate": "outputs/gram128_multistart_20261204/perturbed_affine/candidate.json",
+      "point_audit": {
+        "status": "PASS_RATIONAL_KERNEL_POINT_AUDIT_NOT_CONTINUUM_PROOF",
+        "kernel_sha256": "6bf8cbddc9c131d0f0a89b59a7ca68042e58b3db0367b35ec5f7e77bdf2e3aa6",
+        "positive_factors": 548,
+        "tail_bound": 6.486698166518207,
+        "exact_points": 6,
+        "max_float_vs_exact_error": 1.942890293094024e-15
+      }
+    },
+    {
+      "name": "restart64_affine",
+      "config": {
+        "name": "restart64_affine",
+        "objective": "affine",
+        "start": "lower",
+        "seed": 7104
+      },
+      "iterations_executed": 200,
+      "selected_iteration": 200,
+      "coarse": 1.0936488632904093,
+      "fine": 1.0936450354559688,
+      "coarse_gain": 0.00010644523708425169,
+      "fine_gain": 0.00010645777682949387,
+      "grid_change": 3.827834440528477e-06,
+      "pricing_eigenvalue": -0.7760245435953385,
+      "search_objective": 1.0936544653993034,
+      "kernel": "outputs/gram128_multistart_20261204/restart64_affine/evaluation/kernel.json",
+      "candidate": "outputs/gram128_multistart_20261204/restart64_affine/candidate.json",
+      "point_audit": {
+        "status": "PASS_RATIONAL_KERNEL_POINT_AUDIT_NOT_CONTINUUM_PROOF",
+        "kernel_sha256": "76f40e4301c842bab87d45fc62bd1f06c9b2b57f31d974c79cfdbbd198a54660",
+        "positive_factors": 515,
+        "tail_bound": 89.89472380585164,
+        "exact_points": 6,
+        "max_float_vs_exact_error": 2.5567048478336574e-13
+      }
+    },
+    {
+      "name": "affine_round091",
+      "config": {
+        "name": "continue_affine",
+        "objective": "affine",
+        "start": "best_random",
+        "seed": 7102
+      },
+      "iterations_executed": 91,
+      "selected_iteration": 91,
+      "coarse": 1.0934814721137027,
+      "fine": 1.0934775997427293,
+      "coarse_gain": 0.0002738364137908622,
+      "fine_gain": 0.0002738934900690104,
+      "grid_change": 3.8723709734345135e-06,
+      "pricing_eigenvalue": -4.564766063689423,
+      "search_objective": 1.093486862712258,
+      "kernel": "outputs/gram128_multistart_20261204/affine_round091/evaluation/kernel.json",
+      "candidate": "outputs/gram128_multistart_20261204/affine_round091/candidate.json",
+      "point_audit": {
+        "status": "PASS_RATIONAL_KERNEL_POINT_AUDIT_NOT_CONTINUUM_PROOF",
+        "kernel_sha256": "d9ee4d186aebc3af19de74cc178799ca33eacb17c1c1c017f703143c1b1e89fb",
+        "positive_factors": 715,
+        "tail_bound": 96.125895795278,
+        "exact_points": 6,
+        "max_float_vs_exact_error": 8.618106228652778e-14
+      }
+    }
+  ],
+  "common_grid": {
+    "cutoff": 512,
+    "grids": [
+      5760,
+      11520
+    ],
+    "kernels": {
+      "continue_legacy/evaluation": "f1cb060ff9f7226d2ca4356034ab6117fc86b272a7531d9731c638c29a85dfbc",
+      "continue_affine/evaluation": "0a568d87f468c1856560f19baca4d280e9a5e67c30bb833fe139b3b1f65b5596",
+      "perturbed_affine/evaluation": "6bf8cbddc9c131d0f0a89b59a7ca68042e58b3db0367b35ec5f7e77bdf2e3aa6",
+      "restart64_affine/evaluation": "76f40e4301c842bab87d45fc62bd1f06c9b2b57f31d974c79cfdbbd198a54660",
+      "affine_round091/evaluation": "d9ee4d186aebc3af19de74cc178799ca33eacb17c1c1c017f703143c1b1e89fb",
+      "baseline": "d24d8c9ddd83e61e084e289f13977bae5e1ea42c73e08ff04e0924212faf8e37"
+    }
+  },
+  "improvement_found": true,
+  "interpretation": "Numerical comparisons of rational PSD kernels; exact point checks are not continuum certification or a global optimality proof."
+}

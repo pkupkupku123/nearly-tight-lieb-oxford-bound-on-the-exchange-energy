@@ -1,0 +1,14 @@
+{
+  "status": "PASS_INDEPENDENT_INTEGRAL_FEATURE_COVERAGE_AND_HASH_AUDIT",
+  "D": 0,
+  "rank": 0,
+  "claimed_constant": "1248989049/1000000000",
+  "constant": 1.248989049,
+  "certificate_sha256": "8dc84fd8681eb58b370eac7a09c499cf816aae74818e9ab6028bc111cc9829ac",
+  "integral": "275640799425713769055300523035519769329756288309094509/6000000000000000000000000000000000000000000000000000000",
+  "shards": 729,
+  "intervals": 11658,
+  "exact_feature_points": 8,
+  "builder_sha256": "ae3598b14873a4b5beafec360d4efaaa0eb4033710eddb6bb248e52bad249ef2",
+  "verifier_sha256": "fa5468b157f86388bce8d6796024aeec87b8a151387852d07c8cc9d44b825290"
+}

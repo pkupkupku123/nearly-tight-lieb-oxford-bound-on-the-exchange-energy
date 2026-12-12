@@ -1,0 +1,15 @@
+{
+  "status": "CANDIDATE_AWAITING_CONTINUOUS_PROOF",
+  "D": 128,
+  "nodes": 13003,
+  "numerical": 1.0934736604238748,
+  "candidate_claim": 1.093478866,
+  "candidate_gap": 5.205576125266731e-06,
+  "margin": 5e-07,
+  "cushion": 5e-08,
+  "curvature_factor": "1/4",
+  "decimal_places": 220,
+  "source_sha256": "0a568d87f468c1856560f19baca4d280e9a5e67c30bb833fe139b3b1f65b5596",
+  "certificate_sha256": "eb9731cf3a6db190c10d2abf0fbdb44a68502746fc5572a806f4cef19b0c443d",
+  "max_concurrent_nodes": 4
+}

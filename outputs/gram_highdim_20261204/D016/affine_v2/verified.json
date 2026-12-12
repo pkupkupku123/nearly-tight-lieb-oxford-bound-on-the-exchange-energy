@@ -1,0 +1,32 @@
+{
+  "status": "PASS_CONTINUOUS_EXACT_VERIFICATION",
+  "certificate_sha256": "2b4bb5fa6725c71c7013a61369c1d2ded5336e49166dcdba3138e9012e7a53aa",
+  "claimed_constant": "551388869/500000000",
+  "integral": "23716008264939406600996728625585317630213831372255954266076068297232979/750000000000000000000000000000000000000000000000000000000000000000000000",
+  "intervals": 12986,
+  "shards": 1624,
+  "seconds": 89.84810936450958,
+  "verifier_sha256": "fa5468b157f86388bce8d6796024aeec87b8a151387852d07c8cc9d44b825290",
+  "blocks": 2126128,
+  "leaves": 579540,
+  "subdivisions": 35662,
+  "exact_backend": {
+    "backend": "gmpy2_exact_mpz_mpq",
+    "gmpy2_version": "2.2.1",
+    "decimal_places": 220,
+    "backend_sha256": "ba67ff9b19689d0ee36aee6175dbf0850e069eb55ab0f75b05e1c6956c5295d6",
+    "dependency_sha256": {
+      "scripts/gram_lowdim_20261204/affine_verify.py": "fa5468b157f86388bce8d6796024aeec87b8a151387852d07c8cc9d44b825290",
+      "scripts/gram_dimension_20261202/verification/verify_gram_high_precision.py": "d2e6506a6c9904557f67e12e7e73e6e7613999843a6f47021408b5c1fb1849c1",
+      "scripts/gram_dimension_20261202/verification/gram_certificate.py": "a1b5194e638ad5de2bc7e9c0a774e334403cec586ce53522b93b0ce099b2278e",
+      "scripts/gram_dimension_20261202/verification/gram_exact_arithmetic.py": "ccc2e6933903dbfbb2b8a063bf1d31ef4ce2e6bcfd34934ea2926a6cfc8d3ead",
+      "scripts/gram_lowdim_20261204/scalar_exact.py": "61386c0c1bb2687adfce18b9dddf216c3d109974822465dec28e288b16b94e13"
+    },
+    "interval_sum": "Exact integer dot sums before outward division; positive-power endpoint products.",
+    "fast_backend_sha256": "7235c352c835907a673485cf37b244105a450cd2c68cd04bf06e3cfff1a334b1",
+    "fast_moments_sha256": "ae5532990a7420888ff07832bb1e646e957aea14d8486a3823256219cfd36643",
+    "combined_gap_sha256": "0c75623df5a542c8fe9cf51368eef1d8d05dc08473971eb15bd50f4eb0d9838f"
+  },
+  "driver_sha256": "26895c099ece6ff038e6d4a0e428abed0646caa9237cf90931c53a279836c05e",
+  "total_seconds": 89.99517059698701
+}

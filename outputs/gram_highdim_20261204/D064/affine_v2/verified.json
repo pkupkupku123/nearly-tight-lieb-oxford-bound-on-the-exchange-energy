@@ -1,0 +1,32 @@
+{
+  "status": "PASS_CONTINUOUS_EXACT_VERIFICATION",
+  "certificate_sha256": "871034929947ee5d9a000f5d713011020de5d32df4f490664bd2799c1ec9ad58",
+  "claimed_constant": "1093782727/1000000000",
+  "integral": "98732360082992474744133223313810360217027648872614340264963394819622061615137/3200000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "intervals": 12986,
+  "shards": 5653,
+  "verifier_sha256": "fa5468b157f86388bce8d6796024aeec87b8a151387852d07c8cc9d44b825290",
+  "exact_backend": {
+    "backend": "gmpy2_exact_mpz_mpq",
+    "gmpy2_version": "2.2.1",
+    "decimal_places": 220,
+    "backend_sha256": "ba67ff9b19689d0ee36aee6175dbf0850e069eb55ab0f75b05e1c6956c5295d6",
+    "dependency_sha256": {
+      "scripts/gram_lowdim_20261204/affine_verify.py": "fa5468b157f86388bce8d6796024aeec87b8a151387852d07c8cc9d44b825290",
+      "scripts/gram_dimension_20261202/verification/verify_gram_high_precision.py": "d2e6506a6c9904557f67e12e7e73e6e7613999843a6f47021408b5c1fb1849c1",
+      "scripts/gram_dimension_20261202/verification/gram_certificate.py": "a1b5194e638ad5de2bc7e9c0a774e334403cec586ce53522b93b0ce099b2278e",
+      "scripts/gram_dimension_20261202/verification/gram_exact_arithmetic.py": "ccc2e6933903dbfbb2b8a063bf1d31ef4ce2e6bcfd34934ea2926a6cfc8d3ead",
+      "scripts/gram_lowdim_20261204/scalar_exact.py": "61386c0c1bb2687adfce18b9dddf216c3d109974822465dec28e288b16b94e13"
+    },
+    "interval_sum": "Exact integer dot sums before outward division; positive-power endpoint products.",
+    "fast_backend_sha256": "7235c352c835907a673485cf37b244105a450cd2c68cd04bf06e3cfff1a334b1",
+    "fast_moments_sha256": "ae5532990a7420888ff07832bb1e646e957aea14d8486a3823256219cfd36643",
+    "combined_gap_sha256": "0c75623df5a542c8fe9cf51368eef1d8d05dc08473971eb15bd50f4eb0d9838f"
+  },
+  "driver_sha256": "3ab0ba2ff5d677dcf47fcbdd3f18780035b1e3d863feb98921315d50f2ca9156",
+  "plan_sha256": "2bab64f85ca477f72417cf0745b3e4c1e9adf07a61e5f9d2cd97a6f3deb4f82c",
+  "distributed_nodes": 4,
+  "blocks": 7577913,
+  "leaves": 1163544,
+  "subdivisions": 335637
+}
