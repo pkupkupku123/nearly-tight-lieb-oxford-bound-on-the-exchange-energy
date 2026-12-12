@@ -1,7 +1,5 @@
 # Nearly Tight Lieb–Oxford Bound on the Exchange Energy
 
-> **Data availability:** `results/Table_I/D_128.json.gz` is awaiting manual upload. The other seven result files are present. The all-results check and the D=128 verification require that complete file.
-
 Reproducible numerical optimization, exact verification, and final results for the article by Ye Li. The result files correspond to Table I of the main text and the continuous verification described in the Supplemental Material.
 
 The final witness establishes
