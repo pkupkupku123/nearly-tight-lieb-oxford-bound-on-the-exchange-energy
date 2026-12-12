@@ -1,17 +1,8 @@
 cff-version: 1.2.0
-message: "Please cite the accompanying manuscript when using these data or code."
-title: "Data and code for Nearly Tight Lieb--Oxford Bound on the Exchange Energy"
+message: "Please cite the accompanying article when using this code or these results."
+title: "Nearly Tight Lieb–Oxford Bound on the Exchange Energy"
 type: software
 authors:
   - family-names: Li
     given-names: Ye
-version: "2026.12.12"
-date-released: 2026-12-12
 repository-code: "https://github.com/pkupkupku123/nearly-tight-lieb-oxford-bound-on-the-exchange-energy"
-preferred-citation:
-  type: unpublished
-  title: "Nearly Tight Lieb--Oxford Bound on the Exchange Energy"
-  authors:
-    - family-names: Li
-      given-names: Ye
-  year: 2026

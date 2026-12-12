@@ -1,8 +1,0 @@
-# Original numerical production versions recorded in the archived inputs.
-# Production used Python 3.9.5 on Linux. Use requirements.txt for release tests.
-numpy==1.26.4
-scipy==1.13.1
-mpmath==1.3.0
-gmpy2==2.2.1
-numba==0.60.0
-highspy==1.11.0
