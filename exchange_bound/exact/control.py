@@ -56,7 +56,7 @@ def gap_lower(a,b,c,d,cs,ci,li,cj,lj,beta,terms,moments):
 def prepared(path):
     assert __debug__,'Assertions are part of this verifier'
     raw=Path(path).read_bytes();d=internal(load(path))
-    beta,terms,M=derive(d['factors'],d['specs'])
+    beta,terms,M=derive(d['factors'],d['specs'],d['beta'])
     moments=moments_through_three(d['factors'],d['specs'])
     assert M==1+moments[0][0] and beta==Q(d['beta']) and M==Q(d['tail_bound'])
     cs,gs=d['coordinate_scale'],d['g_scale'];e,g=d['edges'],d['g_values']

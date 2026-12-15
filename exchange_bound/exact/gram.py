@@ -1,6 +1,8 @@
 import math
+from functools import lru_cache
 from fractions import Fraction as Q
 
+@lru_cache(maxsize=None)
 def power_sums(d):
     # r^d+(1-r)^d, as a polynomial in t=4r(1-r).
     a, b = [Q(2)], [Q(1)]
@@ -11,10 +13,10 @@ def power_sums(d):
         a, b = b, c
     return b
 
-def derive(factors, specs):
+def derive(factors, specs, empty_beta=4):
     if not specs:
         assert not factors
-        return Q(4), [], Q(1)
+        return Q(empty_beta), [], Q(1)
     beta = Q(str(specs[0][0]))
     assert beta > 0 and all(Q(str(b)) == beta and type(m) is int and m >= 1 for b,m in specs)
     orders = [m for b,m in specs]

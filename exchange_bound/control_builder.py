@@ -19,7 +19,7 @@ def build(source, output, grid=5760, margin=2e-6, cushion=2e-7, curvature=Q(1,2)
     d = load(source)
     D = d['D']
     factors = [dict(weight=w, vector=v) for w,v in zip(d['w'],d['v'])]
-    beta, terms, M0 = derive(factors, [(d['beta'],m) for m in range(1,D+1)])
+    beta, terms, M0 = derive(factors, [(d['beta'],m) for m in range(1,D+1)], d['beta'])
     lag = [laguerre_coefficients(v) for v in d['v']]
     weights = list(map(Q, d['w']))
     matrix = np.array([[float(sum((w*v[i]*v[j] for w,v in zip(weights,lag)),Q(0)))
@@ -74,7 +74,7 @@ def build(source, output, grid=5760, margin=2e-6, cushion=2e-7, curvature=Q(1,2)
     A = M0*x[0]**2/2 + sum(((b-a)*((2*a+b)*u+(a+2*b)*v)/6
                            for a,b,u,v in zip(x,x[1:],gg,gg[1:])),Q(0))
     cube = Q(27,2)*pi_bounds()[1]*A
-    lo,hi,unit = 0,10**9,10**9
+    lo,hi,unit = 0,10**12,10**12
     while Q(hi,unit)**3 < cube:
         hi *= 2
     while hi-lo > 1:

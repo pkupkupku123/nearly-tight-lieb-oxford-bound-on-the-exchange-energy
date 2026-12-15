@@ -5,45 +5,50 @@ import json
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from fractions import Fraction
 from pathlib import Path
-from .exact import accelerated, control, gap
+from .exact.exact_input import read_witness
 
 
 def initialize():
     assert __debug__, 'Assertions are required; do not run Python with -O.'
+    from .exact import accelerated, control, gap
     accelerated.enable()
     control.gap_lower = gap.bound
 
 
 def check(path):
-    initialize()
-    d, beta, terms, M0, moments, h, intercepts, slopes, digest = control.prepared(str(path))
-    return dict(status='PASS_EXACT_WITNESS_CHECK', D=d['D'],
-                C_upper=d['claimed_constant'], J_over_2pi=d['integral'],
-                intervals=len(d['edges'])-1)
+    d, _, _, info = read_witness(path)
+    return dict(status='PASS_EXACT_WITNESS_CHECK', D=d['D'], beta=info['beta'],
+                C_upper=d['C_upper'], J_over_2pi=d['J_over_2pi'],
+                intervals=info['intervals'])
 
 
 def check_table(root):
     root = Path(root)
     with (root/'Table_I.csv').open(encoding='utf-8', newline='') as f:
         rows = list(csv.DictReader(f))
-    assert [int(r['D']) for r in rows] == [0, 1, 2, 4, 8, 16, 32, 64, 128]
+    dimensions = [0, 1, 2, 4, 8, 16, 32, 64, 128, 256, 512]
+    expected = [(D, beta) for D in dimensions for beta in (4, 6)]
+    if [(int(r['D']), int(r['beta'])) for r in rows] != expected:
+        raise ValueError('Expected both scales for every dimension in Table I')
     cache = {}
-    for row in rows:
+    for row, (D, beta) in zip(rows, expected):
         path = root/row['result']
         if path not in cache:
             cache[path] = check(path)
         report = cache[path]
-        D = int(row['D'])
-        assert report['D'] == (0 if D == 1 else D)
+        if report['D'] != (0 if D == 1 else D) or Fraction(report['beta']) != beta:
+            raise ValueError(f'Incorrect dimension or scale for {path}')
         C = Fraction(report['C_upper'])
-        assert C == Fraction(row['C_upper'])
-        rounded = -((-C.numerator*100000)//C.denominator)
-        assert Fraction(row['C_Table_I']) == Fraction(rounded, 100000)
-        print(json.dumps(dict(report, D=D, C_Table_I=row['C_Table_I'])), flush=True)
+        rounded = -(-C * 10**6 // 1)
+        display = f'{rounded // 10**6}.{rounded % 10**6:06d}'
+        if C != Fraction(row['C_upper']) or row['C_Table_I'] != display:
+            raise ValueError(f'Incorrect bound or rounding for {path}')
+        print(json.dumps(dict(report, D=D, C_Table_I=display)), flush=True)
 
 
 def verify(path, output, workers=1, chunk=16, start=0, stop=None):
     """Certify all rectangles, or an explicitly labelled subset of row intervals."""
+    from .exact import control
     initialize()
     path = str(Path(path).resolve())
     prepared = control.prepared(path)

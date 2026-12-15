@@ -17,7 +17,7 @@ def normalized(vectors):
     return vectors/np.linalg.norm(vectors, axis=1)[:, None]
 
 
-def optimize(D, output, grid=360, rounds=40, workers=1, seed=7102, warm_start=None):
+def optimize(D, output, grid=360, rounds=40, workers=1, seed=7102, warm_start=None, beta=4):
     assert D >= 0 and grid >= 2 and rounds >= 0 and workers >= 1
     output = Path(output)
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -35,12 +35,13 @@ def optimize(D, output, grid=360, rounds=40, workers=1, seed=7102, warm_start=No
     cost = (np.r_[dx*(2*nodes[:-1]+nodes[1:])/6, 0]
             + np.r_[0, dx*(nodes[:-1]+2*nodes[1:])/6])*scale/nodes**3
     rhs = -2*(1-a-b)/norm
-    B, pairs = basis(a, b, D, output.with_suffix('.basis.dat'), workers)
+    B, pairs = basis(a, b, D, output.with_suffix('.basis.dat'), workers, beta)
     rng = np.random.default_rng(seed)
     vectors = np.eye(D)
     if warm_start and D:
         witness = load(warm_start)
-        assert witness['D'] <= D and float(witness['beta']) == 4
+        if witness['D'] > D or Fraction(witness['beta']) != beta:
+            raise ValueError('Warm start must use the same beta and dimension at most D')
         extra = [np.pad(laguerre_vector(v), (0, D-len(v)))
                  for w, v in zip(witness['w'], witness['v']) if Fraction(w) > 0]
         extra = [v for v in extra if np.linalg.norm(v) > 0]
@@ -71,7 +72,7 @@ def optimize(D, output, grid=360, rounds=40, workers=1, seed=7102, warm_start=No
                               min_dual_eigenvalue=float(eigenvalues[0]) if D else 0)), flush=True)
         if C < best:
             best = C
-            candidate = dict(status='NUMERICAL_CANDIDATE', D=D, beta=4,
+            candidate = dict(status='NUMERICAL_CANDIDATE', D=D, beta=beta,
                              w=[format(w, '.17g') for w in W],
                              v=[rational_raw_vector(v) for v in V],
                              x=nodes.tolist(), g=(x[:N]*scale/nodes**3).tolist(),
